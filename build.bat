@@ -19,6 +19,7 @@ setlocal EnableDelayedExpansion
 
 @echo off
 echo Start build at: %date% %time%
+echo "test pipeline"
 
 SET BASE_PATH=%CD%
 SET BUILD_PATH=%BASE_PATH%/build
