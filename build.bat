@@ -19,7 +19,7 @@ setlocal EnableDelayedExpansion
 
 @echo off
 echo Start build at: %date% %time%
-
+echo "test"
 SET BASE_PATH=%CD%
 SET BUILD_PATH=%BASE_PATH%/build
 SET FFMPEG_DLL_PATH=%BASE_PATH%\build\mindspore\ffmpeg_lib
